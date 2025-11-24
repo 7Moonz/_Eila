@@ -1,0 +1,9 @@
+
+/* Wallpaper background override */
+html, body, #root, .app, .main {
+  background-image: url('./images/purple.jpeg');
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+  background-repeat: no-repeat !important;
+}
